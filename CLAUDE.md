@@ -15,7 +15,20 @@ says so.
 
 - `README.md`, `9_Assets/`, `LICENSE`, `LICENSE-HARDWARE` and `.github/workflows/zurp-site.yml` are the
   showcase, written by the zUrp-Astronomics organisation for all its products at once: a project
-  ticket does not touch them.
+  ticket does not touch them, save for the one exception below.
+- Exception — a ticket whose object is to align this repository on the organisation's README kit
+  (folder `readme-kit/` of `zUrp-Astronomics/.github`:
+  https://github.com/zUrp-Astronomics/.github/tree/main/readme-kit) may write the copies that kit
+  provides, and only them — today the header and footer blocks of `README.md`,
+  `.github/workflows/zurp-site.yml` and the check line of `.gitea/workflows/ci.yml`. It pastes each
+  template as is, without any retouch: the site of the organisation compares them byte for byte with
+  the kit and reports every difference. The rest of the showcase stays untouched, even in that
+  ticket; a ticket with any other object does not use this exception.
+- `.gitea/workflows/ci.yml` is not part of the showcase, but its `node --input-type=module -e '…'`
+  line (today in the step "Check of zUrp-Astronomics") is a copy of the kit: it is not edited
+  outside such an alignment ticket. The step that carries it — its name, its place, its job — is the
+  project's: a ticket may move or rename them, as long as the line stays as is, in a job that has
+  checked the repository out.
 - The `0_` to `9_` folder tree and the naming of board files are defined by the organisation in the
   section "Arborescence et nommage des dépôts produit" of its README kit:
   https://github.com/zUrp-Astronomics/.github/blob/main/readme-kit/README.md — follow it, do not

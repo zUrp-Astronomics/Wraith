@@ -7,25 +7,46 @@
 # content/README.md du dépôt zurp-astronomics.github.io.
 
 name: Wraith
-tagline: >-
-  An all-in-one mount controller on a Compute Module 5: mount control, imaging, plate solving and a
-  web UI in one box.
+tagline:
+  fr: >-
+    Un contrôleur de monture tout-en-un sur Compute Module 5 : pilotage de la monture, imagerie,
+    résolution astrométrique et interface web dans un seul boîtier.
+  en: >-
+    An all-in-one mount controller on a Compute Module 5: mount control, imaging, plate solving and a
+    web UI in one box.
 slogan: Ghost in the sky
-category: Controller
+category:
+  fr: Contrôleur
+  en: Controller
 section: future           # mounts | cameras | gadgets | future
 status: future            # wip | future | released — décidé par l'humain, jamais déduit d'une release
 
 description:
-  - >-
-    Wraith is the future all-in-one controller: Raspberry Pi Compute Module 5 inside, full mount
-    control stack + imaging pipeline + astrometry solver + web UI on one board.
-  - >-
-    Replaces the usual mount controller + mini PC combo with a single compact unit. Status: design
-    phase.
+  fr:
+    - >-
+      Wraith est le futur contrôleur tout-en-un : un Raspberry Pi Compute Module 5 embarque sur une
+      seule carte toute la chaîne de pilotage de la monture, le pipeline d'imagerie, le solveur
+      astrométrique et l'interface web.
+    - >-
+      Il remplace le duo habituel contrôleur de monture + mini PC par un seul boîtier compact.
+      Statut : phase de conception.
+  en:
+    - >-
+      Wraith is the future all-in-one controller: Raspberry Pi Compute Module 5 inside, full mount
+      control stack + imaging pipeline + astrometry solver + web UI on one board.
+    - >-
+      Replaces the usual mount controller + mini PC combo with a single compact unit. Status: design
+      phase.
 
 poster: wraith.webp       # à côté de cette fiche — l'affiche série 2 (1254 × 1254)
-posterAlt: >-
-  Wraith poster on a worn, chipped cream plate: a hooded mechanical spectre with glowing white eyes,
-  a skeletal clawed arm and floating curved armour plates dissolves into swirling mist in front of
-  the full moon, grey rays and blueprint sketches of its mask, above the slogan “Ghost in the sky”.
+posterAlt:
+  fr: >-
+    Affiche de Wraith sur une plaque crème usée et écaillée : un spectre mécanique encapuchonné aux
+    yeux blancs lumineux, au bras squelettique griffu et aux plaques d'armure incurvées flottantes, se
+    dissout dans une brume tourbillonnante devant la pleine lune, entre des rayons gris et des
+    croquis techniques de son masque, au-dessus du slogan « Ghost in the sky ».
+  en: >-
+    Wraith poster on a worn, chipped cream plate: a hooded mechanical spectre with glowing white eyes,
+    a skeletal clawed arm and floating curved armour plates dissolves into swirling mist in front of
+    the full moon, grey rays and blueprint sketches of its mask, above the slogan “Ghost in the sky”.
 accent: '#85878a'         # couleur des rayons de l'affiche

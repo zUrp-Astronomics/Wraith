@@ -29,13 +29,15 @@ says so.
   outside such an alignment ticket. The step that carries it — its name, its place, its job — is the
   project's: a ticket may move or rename them, as long as the line stays as is, in a job that has
   checked the repository out.
-- Exception — the product sheet `9_Assets/zurp.yml` is Wraith's own content, read by the
-  organisation's website, and it changes when the human decides so. A ticket whose brief carries a
-  decision of the human on the content of the sheet may modify that file, and only it: the poster,
-  the other files of `9_Assets/` and the rest of the showcase stay untouched, even in that ticket.
-  It follows the organisation's norm for a product sheet, section 9 of the README kit's guide:
+- Exception — the product sheet `9_Assets/zurp.yml`, read by the organisation's website, and the
+  poster, the image file that its `poster:` field names, are Wraith's own content: they change when
+  the human decides so. A ticket whose brief carries a decision of the human on the sheet, on the
+  poster or on both may modify what that decision covers, and only that; a decision on the poster
+  also covers the lines of the sheet that describe the image. The other files of `9_Assets/` and the
+  rest of the showcase stay untouched, even in that ticket. The sheet and the poster follow the
+  organisation's norm for a product sheet, section 9 of the README kit's guide:
   https://github.com/zUrp-Astronomics/.github/blob/main/readme-kit/README.md — follow it, do not
-  restate it here. A ticket whose brief carries no such decision does not use this exception.
+  restate it here. A ticket whose brief carries no such decision touches neither of them.
 - The `0_` to `9_` folder tree and the naming of board files are defined by the organisation in the
   section "Arborescence et nommage des dépôts produit" of its README kit:
   https://github.com/zUrp-Astronomics/.github/blob/main/readme-kit/README.md — follow it, do not
